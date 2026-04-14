@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
-USE_SUPABASE = True
+USE_SUPABASE = False
 SUPABASE_TABLE_NAME = "MedicalDeviceSurvey"
 LOCAL_CSV_PATH = Path("data") / "MedicalDeviceSurvey.csv"
 
@@ -39,6 +39,7 @@ class ColumnSelection:
 
 
 COLUMN_SELECTION = ColumnSelection()
+
 
 def enable_all_columns() -> None:
     for field_name in COLUMN_SELECTION.__dataclass_fields__:
@@ -79,3 +80,19 @@ def exclude_columns(*column_names: str) -> None:
 def reset_column_selection() -> None:
     global COLUMN_SELECTION
     COLUMN_SELECTION = ColumnSelection()
+
+
+def get_selected_column_names() -> list[str]:
+    selected_columns: list[str] = []
+
+    for field_name in COLUMN_SELECTION.__dataclass_fields__:
+        if not getattr(COLUMN_SELECTION, field_name):
+            continue
+
+        if not field_name.startswith("include_"):
+            continue
+
+        column_name = field_name.removeprefix("include_")
+        selected_columns.append(column_name)
+
+    return selected_columns

@@ -6,5 +6,5 @@ from typing import Any
 
 class AbstractDeviceDataSource(ABC):
     @abstractmethod
-    def get_datapoints_by_id(self, device_id: int) -> list[Any]:
+    def get_datapoints_by_id(self, device_id: int) -> dict[str, Any]:
         raise NotImplementedError
