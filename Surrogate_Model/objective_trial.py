@@ -65,23 +65,29 @@ def is_missing_value(value: object) -> bool:
 
 def get_full_row(device_id: int) -> dict[str, object]:
     include_only(*datasource_order)
-    vals = getdata(device_id)
+    row = getdata(device_id)
 
-    if len(vals) != len(datasource_order):
+    if not row:
+        raise ValueError(f"No data returned for id={device_id}.")
+
+    if set(row.keys()) != set(datasource_order):
+        missing_columns = [column for column in datasource_order if column not in row]
+        extra_columns = [column for column in row if column not in datasource_order]
         raise ValueError(
-            f"Expected {len(datasource_order)} values for id={device_id}, got {len(vals)}."
+            f"Unexpected columns for id={device_id}. "
+            f"Missing={missing_columns}, Extra={extra_columns}"
         )
 
-    if any(is_missing_value(value) for value in vals):
+    if any(is_missing_value(row[column_name]) for column_name in datasource_order):
         raise ValueError(f"Missing value encountered for id={device_id}.")
 
     return {
         "device_id": device_id,
-        "medical_specialty": str(vals[0]).strip(),
-        "feasibility": float(vals[1]),
-        "research_alignment": float(vals[2]),
-        "global_health_potential": float(vals[3]),
-        "alternative_effectiveness": float(vals[4]),
+        "medical_specialty": str(row["medical_specialty"]).strip(),
+        "feasibility": float(row["feasibility"]),
+        "research_alignment": float(row["research_alignment"]),
+        "global_health_potential": float(row["global_health_potential"]),
+        "alternative_effectiveness": float(row["alternative_effectiveness"]),
     }
 
 

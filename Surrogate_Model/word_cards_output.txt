@@ -1,0 +1,1063 @@
+MEDICAL DEVICE OPPORTUNITY CARDS
+
+### Card 1 — Biotinidase Test System
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 1.00
+
+Performance Metrics
+- Distance: 0.4859
+- Ideal Score: 1.0000
+
+Record ID: 384
+
+------------------------------------------------------------
+
+### Card 2 — Oscillometer
+Medical Specialty: Cardiovascular
+Use Case: Monitoring
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 9.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.5590
+- Ideal Score: 0.8578
+
+Record ID: 259
+
+------------------------------------------------------------
+
+### Card 3 — Switching valve (ploss)
+Medical Specialty: Anesthesiology
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 9.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.5590
+- Ideal Score: 0.8578
+
+Record ID: 647
+
+------------------------------------------------------------
+
+### Card 4 — Pediatric pulse oximeter
+Medical Specialty: Cardiovascular
+Use Case: Monitoring
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 10.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.5833
+- Ideal Score: 0.8105
+
+Record ID: 21
+
+------------------------------------------------------------
+
+### Card 5 — Fiberoptic nonmetal vaginal speculum
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Surgical
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 8.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6009
+- Ideal Score: 0.7763
+
+Record ID: 132
+
+------------------------------------------------------------
+
+### Card 6 — Vibrio cholerae serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 9.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6124
+- Ideal Score: 0.7540
+
+Record ID: 1536
+
+------------------------------------------------------------
+
+### Card 7 — Delta-aminolevulinic acid test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 1.00
+
+Performance Metrics
+- Distance: 0.6124
+- Ideal Score: 0.7540
+
+Record ID: 369
+
+------------------------------------------------------------
+
+### Card 8 — Venous blood pressure manometer
+Medical Specialty: Cardiovascular
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 8.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 199
+
+------------------------------------------------------------
+
+### Card 9 — Arsenic test system
+Medical Specialty: Clinical Toxicology
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 8.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 566
+
+------------------------------------------------------------
+
+### Card 10 — Chemical cold pack snakebite kit
+Medical Specialty: General Hospital and Personal Use
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 8.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 1220
+
+------------------------------------------------------------
+
+### Card 11 — Uterine balloon tamponade
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 42
+
+------------------------------------------------------------
+
+### Card 12 — Toco-transducer belt (External uterine contraction monitor)
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Monitoring
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 49
+
+------------------------------------------------------------
+
+### Card 13 — Endometrial washer
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 55
+
+------------------------------------------------------------
+
+### Card 14 — Fetal phonocardiographic monitor
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Monitoring
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 73
+
+------------------------------------------------------------
+
+### Card 15 — Fiberoptic metal vaginal speculum
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Surgical
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 106
+
+------------------------------------------------------------
+
+### Card 16 — Gynecological cerclage needle
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Surgical
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 123
+
+------------------------------------------------------------
+
+### Card 17 — Myoma Screw
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Surgical
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 125
+
+------------------------------------------------------------
+
+### Card 18 — Intermittent mandatory ventilation attachment
+Medical Specialty: Anesthesiology
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 746
+
+------------------------------------------------------------
+
+### Card 19 — Galactose-1-phosphate uridyl transferase test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 1.00
+
+Performance Metrics
+- Distance: 0.6509
+- Ideal Score: 0.6792
+
+Record ID: 423
+
+------------------------------------------------------------
+
+### Card 20 — Xylose test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 8.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6972
+- Ideal Score: 0.5890
+
+Record ID: 525
+
+------------------------------------------------------------
+
+### Card 21 — Schistosoma spp. serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 8.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6972
+- Ideal Score: 0.5890
+
+Record ID: 1521
+
+------------------------------------------------------------
+
+### Card 22 — Pediatric oxygen tent/hood, electric
+Medical Specialty: Anesthesiology
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6972
+- Ideal Score: 0.5890
+
+Record ID: 17
+
+------------------------------------------------------------
+
+### Card 23 — Internal pelvimeter
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Surgical
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6972
+- Ideal Score: 0.5890
+
+Record ID: 130
+
+------------------------------------------------------------
+
+### Card 24 — Osmotic fragility test
+Medical Specialty: Hematology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6972
+- Ideal Score: 0.5890
+
+Record ID: 1332
+
+------------------------------------------------------------
+
+### Card 25 — Short increment sensitivity index (SISI) adapter
+Medical Specialty: Ear Nose and Throat
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.6972
+- Ideal Score: 0.5890
+
+Record ID: 898
+
+------------------------------------------------------------
+
+### Card 26 — Endometrial brush
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7071
+- Ideal Score: 0.5697
+
+Record ID: 53
+
+------------------------------------------------------------
+
+### Card 27 — Fetal scalp clip electrode and applicator
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Monitoring
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7071
+- Ideal Score: 0.5697
+
+Record ID: 76
+
+------------------------------------------------------------
+
+### Card 28 — Fetal head elevator
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Surgical
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7071
+- Ideal Score: 0.5697
+
+Record ID: 99
+
+------------------------------------------------------------
+
+### Card 29 — Uterine tenaculum
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Surgical
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7071
+- Ideal Score: 0.5697
+
+Record ID: 129
+
+------------------------------------------------------------
+
+### Card 30 — Sulfonamide test system
+Medical Specialty: Clinical Toxicology
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7407
+- Ideal Score: 0.5044
+
+Record ID: 606
+
+------------------------------------------------------------
+
+### Card 31 — Liquid crystal thermographic system
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Monitoring
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7500
+- Ideal Score: 0.4863
+
+Record ID: 84
+
+------------------------------------------------------------
+
+### Card 32 — Apex cardiographic transducer
+Medical Specialty: Cardiovascular
+Use Case: Monitoring
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7500
+- Ideal Score: 0.4863
+
+Record ID: 272
+
+------------------------------------------------------------
+
+### Card 33 — Microtitrator for clinical use
+Medical Specialty: Clinical Chemistry
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7500
+- Ideal Score: 0.4863
+
+Record ID: 549
+
+------------------------------------------------------------
+
+### Card 34 — Obstetric anesthesia set
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7500
+- Ideal Score: 0.4863
+
+Record ID: 138
+
+------------------------------------------------------------
+
+### Card 35 — Rectal balloon for prostate immobilization
+Medical Specialty: Radiology
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 3.00
+- Alt. Effectiveness: 1.00
+
+Performance Metrics
+- Distance: 0.7500
+- Ideal Score: 0.4863
+
+Record ID: 2195
+
+------------------------------------------------------------
+
+### Card 36 — Citrobacter spp. serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 8.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7817
+- Ideal Score: 0.4246
+
+Record ID: 1450
+
+------------------------------------------------------------
+
+### Card 37 — Fetal blood sampler
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7906
+- Ideal Score: 0.4074
+
+Record ID: 59
+
+------------------------------------------------------------
+
+### Card 38 — Echinococcus spp. serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7906
+- Ideal Score: 0.4074
+
+Record ID: 1465
+
+------------------------------------------------------------
+
+### Card 39 — Haemophilus spp. serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.7906
+- Ideal Score: 0.4074
+
+Record ID: 1481
+
+------------------------------------------------------------
+
+### Card 40 — Software application for contraception
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8207
+- Ideal Score: 0.3487
+
+Record ID: 153
+
+------------------------------------------------------------
+
+### Card 41 — Entamoeba histolytica serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8207
+- Ideal Score: 0.3487
+
+Record ID: 1469
+
+------------------------------------------------------------
+
+### Card 42 — Glutathione Test System
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 3.00
+- Alt. Effectiveness: 1.00
+
+Performance Metrics
+- Distance: 0.8207
+- Ideal Score: 0.3487
+
+Record ID: 435
+
+------------------------------------------------------------
+
+### Card 43 — Heart sound transducer
+Medical Specialty: Cardiovascular
+Use Case: Monitoring
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 8.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 4.00
+
+Performance Metrics
+- Distance: 0.8580
+- Ideal Score: 0.2763
+
+Record ID: 275
+
+------------------------------------------------------------
+
+### Card 44 — Cholylglycine test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8580
+- Ideal Score: 0.2763
+
+Record ID: 397
+
+------------------------------------------------------------
+
+### Card 45 — Formiminoglutamic acid (FIGLU) test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8580
+- Ideal Score: 0.2763
+
+Record ID: 421
+
+------------------------------------------------------------
+
+### Card 46 — Quinine test system
+Medical Specialty: Clinical Toxicology
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8580
+- Ideal Score: 0.2763
+
+Record ID: 602
+
+------------------------------------------------------------
+
+### Card 47 — Reovirus serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 7.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8580
+- Ideal Score: 0.2763
+
+Record ID: 1514
+
+------------------------------------------------------------
+
+### Card 48 — Perineal heater
+Medical Specialty: Obstetrical and Gynecological
+Use Case: Therapeutic
+
+Scores
+- Feasibility: 5.00
+- Research Alignment: 6.00
+- Global Health Impact: 3.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8660
+- Ideal Score: 0.2606
+
+Record ID: 156
+
+------------------------------------------------------------
+
+### Card 49 — Human placental lactogen test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 6.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8660
+- Ideal Score: 0.2606
+
+Record ID: 483
+
+------------------------------------------------------------
+
+### Card 50 — Ethosuximide test system
+Medical Specialty: Clinical Toxicology
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 6.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.8660
+- Ideal Score: 0.2606
+
+Record ID: 581
+
+------------------------------------------------------------
+
+### Card 51 — Continuous glucose monitor secondary alarm system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 3.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.9014
+- Ideal Score: 0.1918
+
+Record ID: 430
+
+------------------------------------------------------------
+
+### Card 52 — Exophthalmometer
+Medical Specialty: Ophthalmic
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 4.00
+- Research Alignment: 6.00
+- Global Health Impact: 3.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.9014
+- Ideal Score: 0.1918
+
+Record ID: 1806
+
+------------------------------------------------------------
+
+### Card 53 — Methylmalonic acid (nonquantitative) test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.9014
+- Ideal Score: 0.1918
+
+Record ID: 467
+
+------------------------------------------------------------
+
+### Card 54 — Kanamycin test system
+Medical Specialty: Clinical Toxicology
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.9014
+- Ideal Score: 0.1918
+
+Record ID: 584
+
+------------------------------------------------------------
+
+### Card 55 — Euglobulin lysis time tests
+Medical Specialty: Hematology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.9014
+- Ideal Score: 0.1918
+
+Record ID: 1342
+
+------------------------------------------------------------
+
+### Card 56 — Campylobacter fetus serological reagents
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 6.00
+- Global Health Impact: 4.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.9014
+- Ideal Score: 0.1918
+
+Record ID: 1448
+
+------------------------------------------------------------
+
+### Card 57 — Nitrogen (amino-nitrogen) test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 8.00
+- Global Health Impact: 3.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 0.9280
+- Ideal Score: 0.1401
+
+Record ID: 469
+
+------------------------------------------------------------
+
+### Card 58 — Staphylococcal typing bacteriophage
+Medical Specialty: Microbiology
+Use Case: Miscellaneous
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 8.00
+- Global Health Impact: 5.00
+- Alt. Effectiveness: 4.00
+
+Performance Metrics
+- Distance: 0.9610
+- Ideal Score: 0.0758
+
+Record ID: 1412
+
+------------------------------------------------------------
+
+### Card 59 — Chymotrypsin test system
+Medical Specialty: Clinical Chemistry
+Use Case: Diagnostic
+
+Scores
+- Feasibility: 3.00
+- Research Alignment: 6.00
+- Global Health Impact: 3.00
+- Alt. Effectiveness: 3.00
+
+Performance Metrics
+- Distance: 1.0000
+- Ideal Score: 0.0000
+
+Record ID: 398
+
+------------------------------------------------------------

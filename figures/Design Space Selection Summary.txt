@@ -1,0 +1,24 @@
+Design Space Selection Summary:
+
+Selected points:   12
+Total ideal score: 8.9527
+Used specialties:  3 -> ['Cardiovascular', 'Clinical Chemistry', 'Obstetrical and Gynecological']
+Used use cases:    3 -> ['diagnostic', 'monitoring', 'surgical']
+Objective value:   7.7527
+
+Selected Points:
+
+  ID | Product Name                                                | Medical Specialty             | Use Case   | Ideal Score |  Feas | Align | Health | Alt Eff
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 384 | Biotinidase Test System                                     | Clinical Chemistry            | diagnostic |      1.0000 |  4.00 |  7.00 |   5.00 |    1.00
+ 259 | Oscillometer                                                | Cardiovascular                | monitoring |      0.8578 |  5.00 |  9.00 |   5.00 |    3.00
+  21 | Pediatric pulse oximeter                                    | Cardiovascular                | monitoring |      0.8105 |  4.00 | 10.00 |   5.00 |    3.00
+ 132 | Fiberoptic nonmetal vaginal speculum                        | Obstetrical and Gynecological | surgical   |      0.7763 |  5.00 |  8.00 |   5.00 |    3.00
+ 369 | Delta-aminolevulinic acid test system                       | Clinical Chemistry            | diagnostic |      0.7540 |  4.00 |  6.00 |   4.00 |    1.00
+ 199 | Venous blood pressure manometer                             | Cardiovascular                | diagnostic |      0.6792 |  5.00 |  8.00 |   4.00 |    3.00
+  49 | Toco-transducer belt (External uterine contraction monitor) | Obstetrical and Gynecological | monitoring |      0.6792 |  5.00 |  7.00 |   5.00 |    3.00
+  55 | Endometrial washer                                          | Obstetrical and Gynecological | diagnostic |      0.6792 |  5.00 |  7.00 |   5.00 |    3.00
+  73 | Fetal phonocardiographic monitor                            | Obstetrical and Gynecological | monitoring |      0.6792 |  5.00 |  7.00 |   5.00 |    3.00
+ 123 | Gynecological cerclage needle                               | Obstetrical and Gynecological | surgical   |      0.6792 |  5.00 |  7.00 |   5.00 |    3.00
+ 125 | Myoma Screw                                                 | Obstetrical and Gynecological | surgical   |      0.6792 |  5.00 |  7.00 |   5.00 |    3.00
+ 423 | Galactose-1-phosphate uridyl transferase test system        | Clinical Chemistry            | diagnostic |      0.6792 |  3.00 |  7.00 |   5.00 |    1.00

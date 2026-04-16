@@ -1,0 +1,61 @@
+  ID | Product Name                                                | Medical Specialty                 | Use Case      |  Feas | Align | Health | Alt Eff | Distance | Ideal Score
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 384 | Biotinidase Test System                                     | Clinical Chemistry                | diagnostic    |  4.00 |  7.00 |   5.00 |    1.00 |   0.4859 |      1.0000
+ 259 | Oscillometer                                                | Cardiovascular                    | monitoring    |  5.00 |  9.00 |   5.00 |    3.00 |   0.5590 |      0.8578
+ 647 | Switching valve (ploss)                                     | Anesthesiology                    | diagnostic    |  5.00 |  9.00 |   5.00 |    3.00 |   0.5590 |      0.8578
+  21 | Pediatric pulse oximeter                                    | Cardiovascular                    | monitoring    |  4.00 | 10.00 |   5.00 |    3.00 |   0.5833 |      0.8105
+ 132 | Fiberoptic nonmetal vaginal speculum                        | Obstetrical and Gynecological     | surgical      |  5.00 |  8.00 |   5.00 |    3.00 |   0.6009 |      0.7763
+1536 | Vibrio cholerae serological reagents                        | Microbiology                      | miscellaneous |  4.00 |  9.00 |   5.00 |    3.00 |   0.6124 |      0.7540
+ 369 | Delta-aminolevulinic acid test system                       | Clinical Chemistry                | diagnostic    |  4.00 |  6.00 |   4.00 |    1.00 |   0.6124 |      0.7540
+ 199 | Venous blood pressure manometer                             | Cardiovascular                    | diagnostic    |  5.00 |  8.00 |   4.00 |    3.00 |   0.6509 |      0.6792
+ 566 | Arsenic test system                                         | Clinical Toxicology               | diagnostic    |  4.00 |  8.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+1220 | Chemical cold pack snakebite kit                            | General Hospital and Personal Use | therapeutic   |  4.00 |  8.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+  42 | Uterine balloon tamponade                                   | Obstetrical and Gynecological     | therapeutic   |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+  49 | Toco-transducer belt (External uterine contraction monitor) | Obstetrical and Gynecological     | monitoring    |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+  55 | Endometrial washer                                          | Obstetrical and Gynecological     | diagnostic    |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+  73 | Fetal phonocardiographic monitor                            | Obstetrical and Gynecological     | monitoring    |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+ 106 | Fiberoptic metal vaginal speculum                           | Obstetrical and Gynecological     | surgical      |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+ 123 | Gynecological cerclage needle                               | Obstetrical and Gynecological     | surgical      |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+ 125 | Myoma Screw                                                 | Obstetrical and Gynecological     | surgical      |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+ 746 | Intermittent mandatory ventilation attachment               | Anesthesiology                    | therapeutic   |  5.00 |  7.00 |   5.00 |    3.00 |   0.6509 |      0.6792
+ 423 | Galactose-1-phosphate uridyl transferase test system        | Clinical Chemistry                | diagnostic    |  3.00 |  7.00 |   5.00 |    1.00 |   0.6509 |      0.6792
+ 525 | Xylose test system                                          | Clinical Chemistry                | diagnostic    |  4.00 |  8.00 |   4.00 |    3.00 |   0.6972 |      0.5890
+1521 | Schistosoma spp. serological reagents                       | Microbiology                      | miscellaneous |  4.00 |  8.00 |   4.00 |    3.00 |   0.6972 |      0.5890
+  17 | Pediatric oxygen tent/hood, electric                        | Anesthesiology                    | therapeutic   |  5.00 |  7.00 |   4.00 |    3.00 |   0.6972 |      0.5890
+ 130 | Internal pelvimeter                                         | Obstetrical and Gynecological     | surgical      |  5.00 |  7.00 |   4.00 |    3.00 |   0.6972 |      0.5890
+1332 | Osmotic fragility test                                      | Hematology                        | miscellaneous |  5.00 |  7.00 |   4.00 |    3.00 |   0.6972 |      0.5890
+ 898 | Short increment sensitivity index (SISI) adapter            | Ear Nose and Throat               | diagnostic    |  4.00 |  7.00 |   5.00 |    3.00 |   0.6972 |      0.5890
+  53 | Endometrial brush                                           | Obstetrical and Gynecological     | diagnostic    |  5.00 |  6.00 |   5.00 |    3.00 |   0.7071 |      0.5697
+  76 | Fetal scalp clip electrode and applicator                   | Obstetrical and Gynecological     | monitoring    |  5.00 |  6.00 |   5.00 |    3.00 |   0.7071 |      0.5697
+  99 | Fetal head elevator                                         | Obstetrical and Gynecological     | surgical      |  5.00 |  6.00 |   5.00 |    3.00 |   0.7071 |      0.5697
+ 129 | Uterine tenaculum                                           | Obstetrical and Gynecological     | surgical      |  5.00 |  6.00 |   5.00 |    3.00 |   0.7071 |      0.5697
+ 606 | Sulfonamide test system                                     | Clinical Toxicology               | diagnostic    |  4.00 |  7.00 |   4.00 |    3.00 |   0.7407 |      0.5044
+  84 | Liquid crystal thermographic system                         | Obstetrical and Gynecological     | monitoring    |  5.00 |  6.00 |   4.00 |    3.00 |   0.7500 |      0.4863
+ 272 | Apex cardiographic transducer                               | Cardiovascular                    | monitoring    |  5.00 |  6.00 |   4.00 |    3.00 |   0.7500 |      0.4863
+ 549 | Microtitrator for clinical use                              | Clinical Chemistry                | miscellaneous |  5.00 |  6.00 |   4.00 |    3.00 |   0.7500 |      0.4863
+ 138 | Obstetric anesthesia set                                    | Obstetrical and Gynecological     | therapeutic   |  4.00 |  6.00 |   5.00 |    3.00 |   0.7500 |      0.4863
+2195 | Rectal balloon for prostate immobilization                  | Radiology                         | therapeutic   |  4.00 |  6.00 |   3.00 |    1.00 |   0.7500 |      0.4863
+1450 | Citrobacter spp. serological reagents                       | Microbiology                      | miscellaneous |  3.00 |  8.00 |   5.00 |    3.00 |   0.7817 |      0.4246
+  59 | Fetal blood sampler                                         | Obstetrical and Gynecological     | diagnostic    |  4.00 |  6.00 |   4.00 |    3.00 |   0.7906 |      0.4074
+1465 | Echinococcus spp. serological reagents                      | Microbiology                      | miscellaneous |  4.00 |  6.00 |   4.00 |    3.00 |   0.7906 |      0.4074
+1481 | Haemophilus spp. serological reagents                       | Microbiology                      | miscellaneous |  4.00 |  6.00 |   4.00 |    3.00 |   0.7906 |      0.4074
+ 153 | Software application for contraception                      | Obstetrical and Gynecological     | therapeutic   |  3.00 |  7.00 |   5.00 |    3.00 |   0.8207 |      0.3487
+1469 | Entamoeba histolytica serological reagents                  | Microbiology                      | miscellaneous |  3.00 |  7.00 |   5.00 |    3.00 |   0.8207 |      0.3487
+ 435 | Glutathione Test System                                     | Clinical Chemistry                | diagnostic    |  3.00 |  7.00 |   3.00 |    1.00 |   0.8207 |      0.3487
+ 275 | Heart sound transducer                                      | Cardiovascular                    | monitoring    |  4.00 |  8.00 |   5.00 |    4.00 |   0.8580 |      0.2763
+ 397 | Cholylglycine test system                                   | Clinical Chemistry                | diagnostic    |  3.00 |  7.00 |   4.00 |    3.00 |   0.8580 |      0.2763
+ 421 | Formiminoglutamic acid (FIGLU) test system                  | Clinical Chemistry                | diagnostic    |  3.00 |  7.00 |   4.00 |    3.00 |   0.8580 |      0.2763
+ 602 | Quinine test system                                         | Clinical Toxicology               | diagnostic    |  3.00 |  7.00 |   4.00 |    3.00 |   0.8580 |      0.2763
+1514 | Reovirus serological reagents                               | Microbiology                      | miscellaneous |  3.00 |  7.00 |   4.00 |    3.00 |   0.8580 |      0.2763
+ 156 | Perineal heater                                             | Obstetrical and Gynecological     | therapeutic   |  5.00 |  6.00 |   3.00 |    3.00 |   0.8660 |      0.2606
+ 483 | Human placental lactogen test system                        | Clinical Chemistry                | diagnostic    |  3.00 |  6.00 |   5.00 |    3.00 |   0.8660 |      0.2606
+ 581 | Ethosuximide test system                                    | Clinical Toxicology               | diagnostic    |  3.00 |  6.00 |   5.00 |    3.00 |   0.8660 |      0.2606
+ 430 | Continuous glucose monitor secondary alarm system           | Clinical Chemistry                | diagnostic    |  4.00 |  6.00 |   3.00 |    3.00 |   0.9014 |      0.1918
+1806 | Exophthalmometer                                            | Ophthalmic                        | diagnostic    |  4.00 |  6.00 |   3.00 |    3.00 |   0.9014 |      0.1918
+ 467 | Methylmalonic acid (nonquantitative) test system            | Clinical Chemistry                | diagnostic    |  3.00 |  6.00 |   4.00 |    3.00 |   0.9014 |      0.1918
+ 584 | Kanamycin test system                                       | Clinical Toxicology               | diagnostic    |  3.00 |  6.00 |   4.00 |    3.00 |   0.9014 |      0.1918
+1342 | Euglobulin lysis time tests                                 | Hematology                        | miscellaneous |  3.00 |  6.00 |   4.00 |    3.00 |   0.9014 |      0.1918
+1448 | Campylobacter fetus serological reagents                    | Microbiology                      | miscellaneous |  3.00 |  6.00 |   4.00 |    3.00 |   0.9014 |      0.1918
+ 469 | Nitrogen (amino-nitrogen) test system                       | Clinical Chemistry                | diagnostic    |  3.00 |  8.00 |   3.00 |    3.00 |   0.9280 |      0.1401
+1412 | Staphylococcal typing bacteriophage                         | Microbiology                      | miscellaneous |  3.00 |  8.00 |   5.00 |    4.00 |   0.9610 |      0.0758
+ 398 | Chymotrypsin test system                                    | Clinical Chemistry                | diagnostic    |  3.00 |  6.00 |   3.00 |    3.00 |   1.0000 |      0.0000
